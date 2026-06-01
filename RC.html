@@ -1,0 +1,67 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle RC</title>
+
+    <!-- QR Code Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            background:#f4f4f4;
+            margin:20px;
+        }
+
+        .container{
+            max-width:800px;
+            margin:auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        img{
+            width:100%;
+            max-width:700px;
+            border:1px solid #ccc;
+        }
+
+        #qrcode{
+            margin-top:20px;
+            display:flex;
+            justify-content:center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Vehicle Registration Certificate</h2>
+
+    <!-- Your RC Image -->
+    <img src="RC.png" alt="Vehicle RC">
+
+    <h3>Scan QR Code to Open This Page</h3>
+    <div id="qrcode"></div>
+</div>
+
+<script>
+    // Replace with your actual website URL
+    var pageURL = "https://yourwebsite.com/rc.html";
+
+    new QRCode(document.getElementById("qrcode"), {
+        text: pageURL,
+        width: 200,
+        height: 200
+    });
+</script>
+
+</body>
+</html>
+```
